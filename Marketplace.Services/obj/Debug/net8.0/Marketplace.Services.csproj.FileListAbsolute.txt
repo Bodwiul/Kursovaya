@@ -1,0 +1,15 @@
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\bin\Debug\net8.0\Marketplace.Services.deps.json
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\bin\Debug\net8.0\Marketplace.Services.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\bin\Debug\net8.0\Marketplace.Services.pdb
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\bin\Debug\net8.0\Marketplace.Data.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\bin\Debug\net8.0\Marketplace.Data.pdb
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.csproj.AssemblyReference.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.AssemblyInfoInputs.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.AssemblyInfo.cs
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.csproj.CoreCompileInputs.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketpl.EBD98F52.Up2Date
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\refint\Marketplace.Services.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\Marketplace.Services.pdb
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Services\obj\Debug\net8.0\ref\Marketplace.Services.dll

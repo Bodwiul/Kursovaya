@@ -1,0 +1,14 @@
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\bin\Debug\net8.0\Marketplace.Data.deps.json
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\bin\Debug\net8.0\Marketplace.Data.runtimeconfig.json
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\bin\Debug\net8.0\Marketplace.Data.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\bin\Debug\net8.0\Marketplace.Data.pdb
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.csproj.AssemblyReference.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.AssemblyInfoInputs.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.AssemblyInfo.cs
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.csproj.CoreCompileInputs.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\refint\Marketplace.Data.dll
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.pdb
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\Marketplace.Data.genruntimeconfig.cache
+C:\Рабочий стол\учёба\четвертый курс\осенний семестр\Разработка и анализ требований\Marketplace\Marketplace.Data\obj\Debug\net8.0\ref\Marketplace.Data.dll
